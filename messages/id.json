@@ -1,0 +1,418 @@
+{
+  "Metadata": {
+    "title": "Istana Gypsum | Solusi Plafon Gypsum & Interior Berkualitas",
+    "description": "Istana Gypsum - Jasa pemasangan plafon gypsum, plafon PVC, partisi gypsum, GRC, interior, dan renovasi bangunan. Berpengalaman, profesional, dan bergaransi.",
+    "keywords": "plafon gypsum, plafon PVC, partisi gypsum, GRC, interior, renovasi, Istana Gypsum, kontraktor plafon, jasa plafon"
+  },
+  "Navbar": {
+    "beranda": "Beranda",
+    "tentang": "Tentang",
+    "layanan": "Layanan",
+    "portofolio": "Portofolio",
+    "faq": "FAQ",
+    "kontak": "Kontak",
+    "slogan": "Gypsum • PVC • Interior • Renovasi",
+    "cta": "Get a Quote"
+  },
+  "Hero": {
+    "tagline": "Building Better Interiors",
+    "title": "Wujudkan Plafon Impian dengan Material Berkualitas & Pengerjaan Profesional",
+    "subtitle": "Melayani pemasangan plafon gypsum, plafon PVC, partisi, GRC, dan renovasi untuk rumah, kantor, toko, hotel, hingga bangunan komersial.",
+    "badge1": "✅ Free Survey",
+    "badge2": "✅ Konsultasi Gratis",
+    "badge3": "✅ Garansi Pengerjaan",
+    "cta1": "Konsultasi Gratis",
+    "cta2": "Hubungi WhatsApp",
+    "cta3": "Lihat Portofolio",
+    "cta4": "Minta Penawaran"
+  },
+  "Stats": {
+    "completed": "Projects Completed",
+    "happy": "Happy Clients",
+    "experience": "Years Experience",
+    "craftsmen": "Expert Craftsmen"
+  },
+  "Trust": {
+    "badge": "Trust & Reliability",
+    "title": "Mengapa Memilih Istana Gypsum?",
+    "subtitle": "Komitmen kami adalah menghadirkan kualitas pengerjaan terbaik serta kejujuran dalam setiap detail kesepakatan proyek.",
+    "items": {
+      "material": {
+        "title": "Material Berkualitas",
+        "desc": "Kami menggunakan bahan baku berstandar nasional dan internasional dari supplier resmi tepercaya untuk ketahanan maksimal."
+      },
+      "team": {
+        "title": "Tim Profesional",
+        "desc": "Didukung oleh tenaga aplikator terlatih, berpengalaman, serta memiliki sertifikasi keahlian khusus."
+      },
+      "price": {
+        "title": "Harga Transparan",
+        "desc": "Penawaran Rencana Anggaran Biaya (RAB) dibuat rinci dan transparan, tanpa adanya biaya siluman di tengah proyek."
+      },
+      "time": {
+        "title": "Tepat Waktu",
+        "desc": "Manajemen pengerjaan proyek terjadwal ketat untuk memastikan penyelesaian serah terima tepat pada waktunya."
+      },
+      "warranty": {
+        "title": "Bergaransi",
+        "desc": "Kami memberikan jaminan garansi pemeliharaan fisik pasca-konstruksi untuk memberikan rasa aman kepada Anda."
+      },
+      "consult": {
+        "title": "Konsultasi Gratis",
+        "desc": "Gratis biaya survei pengukuran lokasi serta konsultasi perancangan desain awal untuk plafon impian Anda."
+      }
+    }
+  },
+  "About": {
+    "badge": "Our Legacy",
+    "title": "Crafting Spaces with Architectural Excellence",
+    "subtitle": "Istana Gypsum began with a simple vision: to provide premium, durable, and aesthetically superior ceiling and wall solutions that stand the test of time. Today, we are leaders in the Indonesian construction industry, trusted by major commercial developers and high-end residential owners alike.",
+    "since": "Since 2014",
+    "legacyDesc": "Setting the gold standard in Indonesian interior infrastructure for over a decade.",
+    "features": {
+      "team": {
+        "title": "Expert Team",
+        "desc": "Certified professionals with specialized training."
+      },
+      "quality": {
+        "title": "Quality First",
+        "desc": "Premium materials sourced for maximum durability."
+      },
+      "price": {
+        "title": "Fair Pricing",
+        "desc": "Transparent quotations with no hidden costs."
+      },
+      "speed": {
+        "title": "Efficient Work",
+        "desc": "On-time delivery without compromising quality."
+      }
+    }
+  },
+  "Services": {
+    "badge": "Our Services",
+    "title": "Comprehensive Interior Solutions",
+    "subtitle": "From residential comfort to commercial grandeur, we provide versatile solutions for every ceiling and partition need.",
+    "learnMore": "Learn More",
+    "items": {
+      "gypsum": {
+        "title": "Gypsum Ceiling",
+        "desc": "Custom architectural designs, from classic tray ceilings to modern minimal drops. Seamless finish and durability guaranteed."
+      },
+      "pvc": {
+        "title": "PVC Ceiling",
+        "desc": "Water-resistant, anti-termite, and maintenance-free PVC solutions available in a variety of wood-grain and modern patterns."
+      },
+      "partition": {
+        "title": "Gypsum Partition",
+        "desc": "Lightweight, sound-insulated, and fire-resistant wall systems for smart office zoning and residential space management."
+      },
+      "grc": {
+        "title": "GRC Installation",
+        "desc": "Glassfiber Reinforced Concrete for durable external moldings, decorative panels, and architectural ornamentation."
+      },
+      "renovation": {
+        "title": "Interior Renovation",
+        "desc": "Comprehensive facelift for your interiors, integrating lighting, wall finishes, and structural enhancements for a premium feel."
+      },
+      "commercial": {
+        "title": "Commercial Projects",
+        "desc": "Large-scale ceiling systems for hotels, hospitals, and office towers. Meeting rigorous safety and acoustic standards."
+      }
+    }
+  },
+  "Portfolio": {
+    "badge": "Project Showcase",
+    "title": "Masterpieces in Gypsum & PVC",
+    "viewDetail": "Lihat Foto Detail",
+    "categories": {
+      "all": "Semua",
+      "home": "Rumah",
+      "office": "Kantor",
+      "cafe": "Cafe",
+      "mosque": "Masjid",
+      "school": "Sekolah",
+      "hotel": "Hotel"
+    },
+    "projects": {
+      "p1": {
+        "title": "Lobby Luxury Sands Hotel",
+        "category": "Hotel Ceiling",
+        "desc": "Custom Dome & Ornate Cornice Installation"
+      },
+      "p2": {
+        "title": "Presidential Suite Ceiling",
+        "category": "Hotel Interior",
+        "desc": "Drop Ceiling with indirect LED lights and premium gold accent borders"
+      },
+      "p3": {
+        "title": "Hotel Corridor PVC Panels",
+        "category": "Hotel Corridor",
+        "desc": "Seamless wood-grain PVC installation"
+      },
+      "p4": {
+        "title": "Emerald Heights Villa Bedroom",
+        "category": "Residential Molding",
+        "desc": "Custom Tray Ceilings & Mood Lighting"
+      },
+      "p5": {
+        "title": "Modern Minimalist Living Room",
+        "category": "Residential Living Room",
+        "desc": "Double-layered Tray Plafon Gypsum with warm perimeter lighting"
+      },
+      "p6": {
+        "title": "Luxury Kitchen Drop Ceiling",
+        "category": "Residential Kitchen",
+        "desc": "Plasterboard detailing with integrated spot lights"
+      },
+      "p7": {
+        "title": "Tech Hub Headquarters Workstations",
+        "category": "Corporate Office",
+        "desc": "Acoustic Ceiling & Smart Partitions"
+      },
+      "p8": {
+        "title": "Executive Boardroom Ceiling",
+        "category": "Office Boardroom",
+        "desc": "Linear partitions with integrated glass panel partitions"
+      },
+      "p9": {
+        "title": "Co-Working Space Smart Partition",
+        "category": "Office Partition",
+        "desc": "Sound-proof double sheet gypsum wall partitions"
+      },
+      "p10": {
+        "title": "Minimalist Coffee Shop",
+        "category": "Cafe Interior",
+        "desc": "Exposed black framing gypsum and warm drop lights"
+      },
+      "p11": {
+        "title": "Bistro Industrial Wood Panels",
+        "category": "Cafe PVC Plafon",
+        "desc": "Rustic wood-grain PVC linear ceiling planks"
+      },
+      "p12": {
+        "title": "Masjid Prayer Hall Ceiling",
+        "category": "Masjid Dome",
+        "desc": "Grand Islamic geometric ceiling dome with gold paint"
+      },
+      "p13": {
+        "title": "Masjid Ornate Wall Calligraphy",
+        "category": "Masjid GRC",
+        "desc": "Custom GRC carved screen panels and arches design"
+      },
+      "p14": {
+        "title": "Auditorium Acoustic Ceilings",
+        "category": "School Auditorium",
+        "desc": "Acoustic plasterboard ceiling clouds to balance echo"
+      },
+      "p15": {
+        "title": "Campus Library Ceiling Panels",
+        "category": "School Library",
+        "desc": "Suspended ceiling system with high fire-resistance"
+      }
+    }
+  },
+  "BeforeAfter": {
+    "badge": "The Transformation",
+    "title": "See the Istana Difference",
+    "subtitle": "Witness how we transform drab, unfinished spaces into architectural masterpieces. Our precision installation and superior materials create a level of finish that defines luxury.",
+    "check1": "Seamless joints and perfectly smooth finishes.",
+    "check2": "Precision-cut angles and flawless level alignment.",
+    "check3": "High-load bearing framing for heavy chandeliers.",
+    "before": "Sebelum",
+    "after": "Sesudah"
+  },
+  "Process": {
+    "badge": "How we work",
+    "title": "Seamless From Start to Finish",
+    "steps": {
+      "t1": "Tahap 01",
+      "t2": "Tahap 02",
+      "t3": "Tahap 03",
+      "t4": "Tahap 04",
+      "t5": "Tahap 05",
+      "t6": "Tahap 06",
+      "s1": {
+        "title": "Consultation",
+        "desc": "Discussing your vision and specific project requirements."
+      },
+      "s2": {
+        "title": "Site Survey",
+        "desc": "Professional measurement and technical evaluation on-site."
+      },
+      "s3": {
+        "title": "Quotation",
+        "desc": "Detailed transparent pricing and project timeline proposal."
+      },
+      "s4": {
+        "title": "Installation",
+        "desc": "Precision execution by our certified craftsman team."
+      },
+      "s5": {
+        "title": "Inspection",
+        "desc": "Rigorous quality control and client review walkthrough."
+      },
+      "s6": {
+        "title": "Finished",
+        "desc": "Handover of your beautiful, upgraded new space."
+      }
+    }
+  },
+  "Testimonials": {
+    "badge": "Ulasan Klien",
+    "title": "Ulasan Asli Klien Kami",
+    "ratingSub": "Google Rating • 186 Reviews",
+    "date1": "1 bulan lalu",
+    "date2": "2 minggu lalu",
+    "date3": "3 minggu lalu",
+    "items": {
+      "t1": {
+        "name": "Budi Santoso",
+        "role": "General Manager, Luxury Sands Hotel",
+        "content": "Istana Gypsum transformed our hotel lobby into a grand experience. Their attention to detail on the circular domes was impeccable. Highly recommended for commercial scale projects."
+      },
+      "t2": {
+        "name": "Santi Wijaya",
+        "role": "Homeowner, Permata Hijau",
+        "content": "The team was professional, clean, and delivered ahead of schedule. The PVC ceiling in our kitchen looks exactly like real wood but is so much easier to maintain!"
+      },
+      "t3": {
+        "name": "Andi Pratama",
+        "role": "Project Lead, ArchiGroup Studio",
+        "content": "From a technical standpoint, their gypsum partitions solved all our acoustic issues in the new office layout. Excellent engineering and smooth finish."
+      }
+    }
+  },
+  "FAQ": {
+    "badge": "Questions",
+    "title": "Frequently Asked Questions",
+    "desc": "Everything you need to know about our products and installation process. Can't find the answer? Feel free to contact our team.",
+    "cta": "Ask a Custom Question",
+    "q1": {
+      "q": "Berapa harga plafon gypsum?",
+      "a": "Harga pemasangan plafon gypsum bervariasi bergantung pada luas ruangan, tipe rangka yang dipilih (baja ringan/hollow), jenis papan gypsum (standard/tahan kelembaban), serta tingkat kesulitan desain (flat/tray/drop ceiling). Hubungi kami untuk mendapatkan penawaran RAB tertulis secara gratis dan transparan."
+    },
+    "q2": {
+      "q": "Apakah bisa survey?",
+      "a": "Tentu saja. Kami menyediakan fasilitas survei kunjungan ke lokasi proyek secara GRATIS tanpa dipungut biaya sepeser pun untuk wilayah jangkauan kami (Madiun, Ponorogo, Magetan, Ngawi, Nganjuk, Kediri). Tim kami akan datang membawa sampel material serta melakukan pengukuran presisi."
+    },
+    "q3": {
+      "q": "Berapa lama pengerjaan?",
+      "a": "Durasi waktu pengerjaan bergantung pada volume proyek. Untuk pengerjaan ruangan hunian standar dengan luasan 4x4m biasanya memerlukan waktu sekitar 2-3 hari kerja dari perakitan rangka, pemasangan papan gypsum, hingga penyelesaian compound sambungan agar halus siap cat."
+    },
+    "q4": {
+      "q": "Apakah ada garansi?",
+      "a": "Ya. Setiap hasil pengerjaan pemasangan plafon dan partisi dari Istana Gypsum dilengkapi dengan jaminan garansi pemeliharaan fisik tertulis. Jaminan garansi ini mencakup keretakan sambungan atau kendala struktural lainnya pasca pengerjaan proyek selesai."
+    }
+  },
+  "Coverage": {
+    "badge": "Jangkauan Wilayah",
+    "title": "Area Layanan Kami",
+    "subtitle": "Kami melayani pengerjaan proyek interior skala kecil hingga besar di seluruh wilayah Jawa Timur bagian barat.",
+    "title2": "Melayani Proyek di Berbagai Wilayah Jawa Timur",
+    "desc": "Untuk menjamin kelancaran komunikasi dan pengawasan mutu pengerjaan fisik di lapangan, tim teknis kami siap memobilisasi survei pengukuran lokasi secara cuma-cuma pada kota/kabupaten berikut:",
+    "mapTitle": "Peta Jangkauan Layanan",
+    "mapSub": "Layanan premium menjangkau wilayah Karesidenan Madiun dan sekitarnya.",
+    "mapDesc": "Estimasi proyek selesai: {count}+ Proyek. Siap melakukan survei lokasi gratis dan cepat.",
+    "mapHover": "Arahkan kursor Anda ke titik lokasi untuk melihat rincian jangkauan area proyek.",
+    "note": "*Siap melayani survei lokasi gratis dan cepat. Hubungi tim kami untuk konsultasi jadwal kunjungan tim estimator."
+  },
+  "Contact": {
+    "badge": "Get In Touch",
+    "title": "Hubungi Istana Gypsum",
+    "subtitle": "Konsultasikan kebutuhan konstruksi plafon, partisi, dan renovasi Anda. Kami siap melayani dengan penawaran terbaik.",
+    "panelTitle": "Informasi Kontak & Operasional",
+    "addressTitle": "Alamat Kantor",
+    "address": "Jl. Raya Madiun-Ponorogo No. 88, Karesidenan Madiun, Jawa Timur, Indonesia",
+    "phone": "WhatsApp",
+    "email": "Email Us",
+    "hoursTitle": "Jam Operasional",
+    "hours": "Senin - Sabtu: 08:00 - 17:00 WIB",
+    "formTitle": "Kirim Permintaan Penawaran RAB",
+    "name": "Nama Lengkap",
+    "phoneLabel": "Nomor WhatsApp",
+    "serviceLabel": "Layanan Yang Diminati",
+    "message": "Deskripsi Proyek Anda",
+    "placeholderName": "Nama Anda",
+    "placeholderPhone": "08XX-XXXX-XXXX",
+    "placeholderMsg": "Contoh: Rencana pasang drop ceiling gypsum ukuran 5x6m di ruang tamu...",
+    "submit": "Ajukan Penawaran Gratis",
+    "successTitle": "Terima kasih atas pengajuan Anda!",
+    "successDesc": "Tim estimator kami akan segera menghubungi nomor telepon Anda dalam waktu maksimal 24 jam untuk menjadwalkan survei lokasi gratis.",
+    "services": {
+      "s1": "Pemasangan Plafon Gypsum",
+      "s2": "Pemasangan Plafon PVC",
+      "s3": "Pembuatan Partisi Dinding",
+      "s4": "Pemasangan Ornamen GRC",
+      "s5": "Renovasi Interior Lengkap"
+    }
+  },
+  "Footer": {
+    "desc": "Spesialis jasa pasang plafon gypsum, plafon PVC, partisi dinding gypsum, ornamen GRC, serta renovasi interior berkualitas tinggi dengan standar mutu nasional sejak 2014.",
+    "services": "Layanan Kami",
+    "area": "Area Layanan",
+    "contact": "Kontak & Operasional",
+    "copyright": "Istana Gypsum. All rights reserved.",
+    "tagline": "Designed with Premium Architectural Standards.",
+    "plafon": "Plafon & Interior"
+  },
+  "Floating": {
+    "whatsapp": "WhatsApp Konsultasi",
+    "call": "Hubungi Telepon",
+    "top": "Kembali Ke Atas"
+  },
+  "CTA": {
+    "title": "Siap Mewujudkan Interior Impian Anda?",
+    "subtitle": "Konsultasikan kebutuhan plafon dan interior Anda dengan tim profesional kami. Gratis survei dan estimasi biaya!",
+    "button": "Hubungi via WhatsApp"
+  },
+  "Trust": {
+    "badge": "Mengapa Memilih Kami",
+    "title": "Mengapa Memilih Istana Gypsum?",
+    "subtitle": "Kami menjaga mutu layanan melalui sertifikasi produk resmi serta komitmen pengawasan kualitas terstandar.",
+    "certTitle": "Sertifikat Resmi",
+    "cert1Title": "Sertifikasi Kualitas Jayaboard",
+    "cert1Desc": "Aplikator berlisensi resmi dengan standar instalasi presisi tinggi.",
+    "cert2Title": "Garansi Pemeliharaan Fisik",
+    "cert2Desc": "Jaminan mutu proteksi keretakan plafon selama 180 hari kerja.",
+    "reviewsTitle": "Google Reviews",
+    "partnerTitle": "Partner & Supplier Material",
+    "items": {
+      "material": {
+        "title": "Material Berkualitas",
+        "desc": "Kami hanya menggunakan material gypsum, PVC, dan rangka baja ringan berkualitas tinggi dari supplier resmi bersertifikasi."
+      },
+      "team": {
+        "title": "Tim Profesional",
+        "desc": "Dikerjakan oleh tim tukang berpengalaman yang terlatih dalam pemasangan plafon, partisi, dan finishing interior presisi."
+      },
+      "price": {
+        "title": "Harga Transparan",
+        "desc": "Estimasi biaya diberikan secara tertulis dan transparan melalui RAB resmi sebelum pengerjaan dimulai, tanpa biaya tersembunyi."
+      },
+      "time": {
+        "title": "Tepat Waktu",
+        "desc": "Komitmen penyelesaian proyek sesuai jadwal yang telah disepakati bersama, dengan monitoring progres secara berkala."
+      },
+      "warranty": {
+        "title": "Bergaransi",
+        "desc": "Setiap proyek dilengkapi garansi pemeliharaan fisik tertulis untuk menjamin kualitas hasil pengerjaan jangka panjang."
+      },
+      "consult": {
+        "title": "Konsultasi Gratis",
+        "desc": "Layanan survei lokasi dan konsultasi desain interior secara gratis untuk wilayah jangkauan kami tanpa biaya apapun."
+      }
+    }
+  },
+  "Partnership": {
+    "badge": "Kemitraan B2B",
+    "title": "Kemitraan Kontraktor & Developer",
+    "subtitle": "Kami menyediakan pasokan material berkualitas tinggi dan jasa instalasi profesional dengan harga khusus proyek.",
+    "p1Title": "Harga Khusus Proyek",
+    "p1Desc": "Dapatkan penawaran harga grosir material dan tarif instalasi khusus untuk proyek skala komersial maupun perumahan.",
+    "p2Title": "Manajer Proyek Dedikasi",
+    "p2Desc": "Satu narahubung khusus untuk memastikan kelancaran koordinasi di lapangan, pengawasan kualitas, dan ketepatan jadwal.",
+    "p3Title": "Prioritas Pengiriman & Jadwal",
+    "p3Desc": "Penjadwalan survei lokasi cepat dan pengiriman material prioritas tinggi untuk menjaga kelancaran timeline konstruksi Anda.",
+    "cta": "Ajukan Proposal Kemitraan"
+  }
+}

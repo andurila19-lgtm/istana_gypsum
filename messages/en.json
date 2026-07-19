@@ -1,0 +1,418 @@
+{
+  "Metadata": {
+    "title": "Istana Gypsum | Premium Plasterboard & Architectural Interior Solutions",
+    "description": "Istana Gypsum - Professional installation of gypsum ceilings, PVC ceilings, plasterboard partitions, GRC moldings, and interior renovations. Experienced and guaranteed.",
+    "keywords": "gypsum ceiling, PVC ceiling, gypsum partition, GRC moldings, interior design, renovation, Istana Gypsum, ceiling contractor, ceiling services"
+  },
+  "Navbar": {
+    "beranda": "Home",
+    "tentang": "About",
+    "layanan": "Services",
+    "portofolio": "Portfolio",
+    "faq": "FAQ",
+    "kontak": "Contact",
+    "slogan": "Gypsum • PVC • Interior • Renovation",
+    "cta": "Get a Quote"
+  },
+  "Hero": {
+    "tagline": "Building Better Interiors",
+    "title": "Realize Your Dream Ceilings with Premium Materials & Professional Workmanship",
+    "subtitle": "Providing installation of gypsum ceilings, PVC ceilings, wall partitions, GRC, and complete renovations for residential homes, corporate offices, retail stores, hotels, and institutional facilities.",
+    "badge1": "✅ Free Survey",
+    "badge2": "✅ Free Consultation",
+    "badge3": "✅ Service Warranty",
+    "cta1": "Free Consultation",
+    "cta2": "Contact WhatsApp",
+    "cta3": "View Portfolio",
+    "cta4": "Request Quotation"
+  },
+  "Stats": {
+    "completed": "Projects Completed",
+    "happy": "Happy Clients",
+    "experience": "Years Experience",
+    "craftsmen": "Expert Craftsmen"
+  },
+  "Trust": {
+    "badge": "Trust & Reliability",
+    "title": "Why Clients Trust Istana Gypsum?",
+    "subtitle": "Our commitment is to deliver the highest craftsmanship quality along with ultimate transparency in every contract agreement.",
+    "items": {
+      "material": {
+        "title": "High Quality Materials",
+        "desc": "We use national and international standard raw materials from official suppliers to guarantee maximum durability."
+      },
+      "team": {
+        "title": "Professional Team",
+        "desc": "Supported by certified, trained, and highly experienced local applicators for flawless project output."
+      },
+      "price": {
+        "title": "Transparent Pricing",
+        "desc": "Detailed Bill of Quantities (RAB) is compiled cleanly. We guarantee zero hidden costs or midway markup."
+      },
+      "time": {
+        "title": "On-Time Completion",
+        "desc": "Every project is executed under a strict milestone timeline to ensure on-time project handover."
+      },
+      "warranty": {
+        "title": "Guaranteed Results",
+        "desc": "All of our ceiling and wall partition installations come with written post-handover structural warranties."
+      },
+      "consult": {
+        "title": "Free Consultations",
+        "desc": "Get complimentary on-site measurements and custom design consultations with no obligation."
+      }
+    }
+  },
+  "About": {
+    "badge": "Our Legacy",
+    "title": "Crafting Spaces with Architectural Excellence",
+    "subtitle": "Istana Gypsum began with a simple vision: to provide premium, durable, and aesthetically superior ceiling and wall solutions that stand the test of time. Today, we are leaders in the Indonesian construction industry, trusted by major commercial developers and high-end residential owners alike.",
+    "since": "Since 2014",
+    "legacyDesc": "Setting the gold standard in Indonesian interior infrastructure for over a decade.",
+    "features": {
+      "team": {
+        "title": "Expert Team",
+        "desc": "Certified professionals with specialized training."
+      },
+      "quality": {
+        "title": "Quality First",
+        "desc": "Premium materials sourced for maximum durability."
+      },
+      "price": {
+        "title": "Fair Pricing",
+        "desc": "Transparent quotations with no hidden costs."
+      },
+      "speed": {
+        "title": "Efficient Work",
+        "desc": "On-time delivery without compromising quality."
+      }
+    }
+  },
+  "Services": {
+    "badge": "Our Services",
+    "title": "Comprehensive Interior Solutions",
+    "subtitle": "From residential comfort to commercial grandeur, we provide versatile solutions for every ceiling and partition need.",
+    "learnMore": "Learn More",
+    "items": {
+      "gypsum": {
+        "title": "Gypsum Ceiling",
+        "desc": "Custom architectural designs, from classic tray ceilings to modern minimal drops. Seamless finish and durability guaranteed."
+      },
+      "pvc": {
+        "title": "PVC Ceiling",
+        "desc": "Water-resistant, anti-termite, and maintenance-free PVC solutions available in a variety of wood-grain and modern patterns."
+      },
+      "partition": {
+        "title": "Gypsum Partition",
+        "desc": "Lightweight, sound-insulated, and fire-resistant wall systems for smart office zoning and residential space management."
+      },
+      "grc": {
+        "title": "GRC Installation",
+        "desc": "Glassfiber Reinforced Concrete for durable external moldings, decorative panels, and architectural ornamentation."
+      },
+      "renovation": {
+        "title": "Interior Renovation",
+        "desc": "Comprehensive facelift for your interiors, integrating lighting, wall finishes, and structural enhancements for a premium feel."
+      },
+      "commercial": {
+        "title": "Commercial Projects",
+        "desc": "Large-scale ceiling systems for hotels, hospitals, and office towers. Meeting rigorous safety and acoustic standards."
+      }
+    }
+  },
+  "Portfolio": {
+    "badge": "Project Showcase",
+    "title": "Masterpieces in Gypsum & PVC",
+    "viewDetail": "View Detail Photo",
+    "categories": {
+      "all": "All",
+      "home": "Home",
+      "office": "Office",
+      "cafe": "Cafe",
+      "mosque": "Mosque",
+      "school": "School",
+      "hotel": "Hotel"
+    },
+    "projects": {
+      "p1": {
+        "title": "Luxury Sands Hotel Lobby",
+        "category": "Hotel Ceiling",
+        "desc": "Custom Dome & Ornate Cornice Installation"
+      },
+      "p2": {
+        "title": "Presidential Suite Ceiling",
+        "category": "Hotel Interior",
+        "desc": "Drop Ceiling with indirect LED lights and premium gold accent borders"
+      },
+      "p3": {
+        "title": "Hotel Corridor PVC Panels",
+        "category": "Hotel Corridor",
+        "desc": "Seamless wood-grain PVC installation"
+      },
+      "p4": {
+        "title": "Emerald Heights Villa Bedroom",
+        "category": "Residential Molding",
+        "desc": "Custom Tray Ceilings & Mood Lighting"
+      },
+      "p5": {
+        "title": "Modern Minimalist Living Room",
+        "category": "Residential Living Room",
+        "desc": "Double-layered Tray Plafon Gypsum with warm perimeter lighting"
+      },
+      "p6": {
+        "title": "Luxury Kitchen Drop Ceiling",
+        "category": "Residential Kitchen",
+        "desc": "Plasterboard detailing with integrated spot lights"
+      },
+      "p7": {
+        "title": "Tech Hub Headquarters Workstations",
+        "category": "Corporate Office",
+        "desc": "Acoustic Ceiling & Smart Partitions"
+      },
+      "p8": {
+        "title": "Executive Boardroom Ceiling",
+        "category": "Office Boardroom",
+        "desc": "Linear partitions with integrated glass panel partitions"
+      },
+      "p9": {
+        "title": "Co-Working Space Smart Partition",
+        "category": "Office Partition",
+        "desc": "Sound-proof double sheet gypsum wall partitions"
+      },
+      "p10": {
+        "title": "Minimalist Coffee Shop",
+        "category": "Cafe Interior",
+        "desc": "Exposed black framing gypsum and warm drop lights"
+      },
+      "p11": {
+        "title": "Bistro Industrial Wood Panels",
+        "category": "Cafe PVC Plafon",
+        "desc": "Rustic wood-grain PVC linear ceiling planks"
+      },
+      "p12": {
+        "title": "Masjid Prayer Hall Ceiling",
+        "category": "Masjid Dome",
+        "desc": "Grand Islamic geometric ceiling dome with gold paint"
+      },
+      "p13": {
+        "title": "Masjid Ornate Wall Calligraphy",
+        "category": "Masjid GRC",
+        "desc": "Custom GRC carved screen panels and arches design"
+      },
+      "p14": {
+        "title": "Auditorium Acoustic Ceilings",
+        "category": "School Auditorium",
+        "desc": "Acoustic plasterboard ceiling clouds to balance echo"
+      },
+      "p15": {
+        "title": "Campus Library Ceiling Panels",
+        "category": "School Library",
+        "desc": "Suspended ceiling system with high fire-resistance"
+      }
+    }
+  },
+  "BeforeAfter": {
+    "badge": "The Transformation",
+    "title": "See the Istana Difference",
+    "subtitle": "Witness how we transform drab, unfinished spaces into architectural masterpieces. Our precision installation and superior materials create a level of finish that defines luxury.",
+    "check1": "Seamless joints and perfectly smooth finishes.",
+    "check2": "Precision-cut angles and flawless level alignment.",
+    "check3": "High-load bearing framing for heavy chandeliers.",
+    "before": "Before",
+    "after": "After"
+  },
+  "Process": {
+    "badge": "How we work",
+    "title": "Seamless From Start to Finish",
+    "steps": {
+      "t1": "Step 01",
+      "t2": "Step 02",
+      "t3": "Step 03",
+      "t4": "Step 04",
+      "t5": "Step 05",
+      "t6": "Step 06",
+      "s1": {
+        "title": "Consultation",
+        "desc": "Discussing your vision and specific project requirements."
+      },
+      "s2": {
+        "title": "Site Survey",
+        "desc": "Professional measurement and technical evaluation on-site."
+      },
+      "s3": {
+        "title": "Quotation",
+        "desc": "Detailed transparent pricing and project timeline proposal."
+      },
+      "s4": {
+        "title": "Installation",
+        "desc": "Precision execution by our certified craftsman team."
+      },
+      "s5": {
+        "title": "Inspection",
+        "desc": "Rigorous quality control and client review walkthrough."
+      },
+      "s6": {
+        "title": "Finished",
+        "desc": "Handover of your beautiful, upgraded new space."
+      }
+    }
+  },
+  "Testimonials": {
+    "badge": "Reviews",
+    "title": "Client Testimonials",
+    "ratingSub": "Google Rating • 186 Reviews",
+    "date1": "1 month ago",
+    "date2": "2 weeks ago",
+    "date3": "3 weeks ago",
+    "items": {
+      "t1": {
+        "name": "Budi Santoso",
+        "role": "General Manager, Luxury Sands Hotel",
+        "content": "Istana Gypsum transformed our hotel lobby into a grand experience. Their attention to detail on the circular domes was impeccable. Highly recommended for commercial scale projects."
+      },
+      "t2": {
+        "name": "Santi Wijaya",
+        "role": "Homeowner, Permata Hijau",
+        "content": "The team was professional, clean, and delivered ahead of schedule. The PVC ceiling in our kitchen looks exactly like real wood but is so much easier to maintain!"
+      },
+      "t3": {
+        "name": "Andi Pratama",
+        "role": "Project Lead, ArchiGroup Studio",
+        "content": "From a technical standpoint, their gypsum partitions solved all our acoustic issues in the new office layout. Excellent engineering and smooth finish."
+      }
+    }
+  },
+  "FAQ": {
+    "badge": "Questions",
+    "title": "Frequently Asked Questions",
+    "desc": "Everything you need to know about our products and installation process. Can't find the answer? Feel free to contact our team.",
+    "cta": "Ask a Custom Question",
+    "q1": {
+      "q": "How much does a gypsum ceiling cost?",
+      "a": "Pricing varies depending on project scope, framing types (light steel / hollow), plasterboard model selection (standard or moisture-resistant), and architectural detailing complexity (flat vs drop tray ceilings). Contact us for a detailed BOQ estimate."
+    },
+    "q2": {
+      "q": "Can you do an on-site survey?",
+      "a": "Absolutely. We offer complete on-site survey visits for FREE within our coverage zones (Madiun, Ponorogo, Magetan, Ngawi, Nganjuk, Kediri). A field estimator will take precise measurements and bring product catalogues."
+    },
+    "q3": {
+      "q": "How long does a standard installation take?",
+      "a": "Project duration depends on complexity. Typically, a standard residential room (4x4 meters) takes 2 to 3 working days from steel framing and board installation to sanding and joint compound finishing."
+    },
+    "q4": {
+      "q": "Do you provide structural warranties?",
+      "a": "Yes. Every ceiling and partition project built by Istana Gypsum comes with written post-handover physical warranties covering joint integrity and ceiling leveling structural details."
+    }
+  },
+  "Coverage": {
+    "badge": "Service Area",
+    "title": "Our Service Coverage",
+    "subtitle": "We provide premium interior construction and plasterboard services across West East Java region.",
+    "title2": "Serving Diverse Projects Across East Java",
+    "desc": "To ensure immediate mobilization, swift logistics, and top supervision, our technical team is fully equipped to deploy to the following municipalities:",
+    "mapTitle": "Service Range Map",
+    "mapSub": "Premium coverage centered around Madiun Residency and surrounding regions.",
+    "mapDesc": "Estimated completed: {count}+ Projects. Ready for free on-site survey.",
+    "mapHover": "Hover over any pin indicator to view specific project details in the region.",
+    "note": "*Complimentary on-site measurements. Contact us directly to book a scheduler date for your building."
+  },
+  "Contact": {
+    "badge": "Get In Touch",
+    "title": "Contact Istana Gypsum",
+    "subtitle": "Discuss your ceiling, partition, or renovation needs. We are ready to formulate the best rates for your property.",
+    "panelTitle": "Operational & Contact Info",
+    "addressTitle": "Head Office",
+    "address": "Jl. Raya Madiun-Ponorogo No. 88, Madiun Residency, East Java, Indonesia",
+    "phone": "WhatsApp",
+    "email": "Email Us",
+    "hoursTitle": "Operating Hours",
+    "hours": "Mon - Sat: 08:00 - 17:00 WIB",
+    "formTitle": "Request a Free Quotation (BOQ)",
+    "name": "Full Name",
+    "phoneLabel": "WhatsApp Number",
+    "serviceLabel": "Service of Interest",
+    "message": "Project Description",
+    "placeholderName": "Your Name",
+    "placeholderPhone": "08XX-XXXX-XXXX",
+    "placeholderMsg": "Example: Planning to install 5x6m tray gypsum ceiling in our family living room...",
+    "submit": "Submit Request",
+    "successTitle": "Thank you for your submission!",
+    "successDesc": "Our estimation team will follow up on your WhatsApp within 24 hours to schedule a free site survey visit.",
+    "services": {
+      "s1": "Gypsum Ceiling Installation",
+      "s2": "PVC Ceiling Installation",
+      "s3": "Drywall Partition Systems",
+      "s4": "GRC Ornamental Moldings",
+      "s5": "Complete Interior Facelift"
+    }
+  },
+  "Footer": {
+    "desc": "Specialists in the installation of gypsum ceilings, PVC ceilings, drywall partition systems, GRC moldings, and complete interior architectural facelifts since 2014.",
+    "services": "Our Services",
+    "area": "Service Area",
+    "contact": "Contact & Hours",
+    "copyright": "Istana Gypsum. All rights reserved.",
+    "tagline": "Designed with Premium Architectural Standards.",
+    "plafon": "Ceilings & Interiors"
+  },
+  "Floating": {
+    "whatsapp": "WhatsApp Consultation",
+    "call": "Call Direct",
+    "top": "Back to Top"
+  },
+  "CTA": {
+    "title": "Ready to Realize Your Dream Interior?",
+    "subtitle": "Consult your ceiling and interior needs with our professional team. Free site survey and cost estimation!",
+    "button": "Contact via WhatsApp"
+  },
+  "Trust": {
+    "badge": "Why Choose Us",
+    "title": "Why Choose Istana Gypsum?",
+    "subtitle": "We maintain service quality through official product certifications and standardized quality control commitments.",
+    "certTitle": "Official Certifications",
+    "cert1Title": "Jayaboard Quality Certification",
+    "cert1Desc": "Licensed applicator with high-precision installation standards.",
+    "cert2Title": "Physical Maintenance Warranty",
+    "cert2Desc": "Ceiling crack protection quality guarantee for 180 working days.",
+    "reviewsTitle": "Google Reviews",
+    "partnerTitle": "Partners & Material Suppliers",
+    "items": {
+      "material": {
+        "title": "Quality Materials",
+        "desc": "We only use high-quality gypsum, PVC, and lightweight steel frames from certified official suppliers."
+      },
+      "team": {
+        "title": "Professional Team",
+        "desc": "Executed by experienced craftsmen trained in precision ceiling installation, partitioning, and interior finishing."
+      },
+      "price": {
+        "title": "Transparent Pricing",
+        "desc": "Cost estimates are provided in writing through an official budget plan before work begins, with no hidden fees."
+      },
+      "time": {
+        "title": "On-Time Delivery",
+        "desc": "Commitment to project completion on the agreed schedule, with regular progress monitoring and updates."
+      },
+      "warranty": {
+        "title": "Guaranteed Work",
+        "desc": "Every project comes with a written physical maintenance warranty to ensure long-term workmanship quality."
+      },
+      "consult": {
+        "title": "Free Consultation",
+        "desc": "Free site survey and interior design consultation services for all areas within our coverage at no cost."
+      }
+    }
+  },
+  "Partnership": {
+    "badge": "B2B Partnership",
+    "title": "Contractor & Developer Partnership",
+    "subtitle": "We offer premium material supply and professional installation services at project-specific wholesale rates.",
+    "p1Title": "Project-Specific Pricing",
+    "p1Desc": "Get special wholesale pricing on materials and installation tariffs tailored for commercial and residential developments.",
+    "p2Title": "Dedicated Project Manager",
+    "p2Desc": "A single point of contact to ensure seamless site coordination, strict quality control, and schedule adherence.",
+    "p3Title": "Priority Dispatch & Scheduling",
+    "p3Desc": "Fast-tracked site surveys and priority material delivery to keep your construction timeline running smoothly.",
+    "cta": "Submit Partnership Proposal"
+  }
+}
