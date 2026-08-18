@@ -51,7 +51,7 @@ export default function About() {
             </ScrollAnimation>
 
             {/* Floating Historical Badge */}
-            <ScrollAnimation delay={0.3} variant="scale" className="absolute -bottom-5 right-2 sm:right-6 lg:-right-8 z-20 bg-brand-deep text-white p-3.5 sm:p-6 rounded-2xl shadow-xl flex items-center gap-3 sm:gap-4.5 border border-white/10">
+            <ScrollAnimation delay={0.3} variant="scale" className="absolute -bottom-5 right-2 sm:right-6 lg:-right-4 z-20 bg-brand-deep text-white p-3.5 sm:p-6 rounded-2xl shadow-xl flex items-center gap-3 sm:gap-4.5 border border-white/10">
               <div className="font-display text-3xl sm:text-5xl font-black text-gold-accent leading-none">
                 10+
               </div>

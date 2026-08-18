@@ -29,9 +29,9 @@ export default async function Home({
   return (
     <>
       <Navbar />
-      <main>
+      <main className="overflow-x-hidden w-full max-w-full">
         {/* Section 1: Hero + Quick Stats */}
-        <div className="bg-gray-950 pb-12 sm:pb-16 relative z-10">
+        <div className="bg-gray-950 pb-12 sm:pb-16 relative z-10 overflow-hidden">
           <Hero />
           <Stats />
         </div>

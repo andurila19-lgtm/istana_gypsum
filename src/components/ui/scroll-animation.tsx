@@ -14,23 +14,23 @@ interface ScrollAnimationProps {
 
 const variants: Record<string, { hidden: Variant; visible: Variant }> = {
   fadeUp: {
-    hidden: { opacity: 0, y: 60 },
+    hidden: { opacity: 0, y: 28 },
     visible: { opacity: 1, y: 0 },
   },
   fadeDown: {
-    hidden: { opacity: 0, y: -60 },
+    hidden: { opacity: 0, y: -28 },
     visible: { opacity: 1, y: 0 },
   },
   fadeLeft: {
-    hidden: { opacity: 0, x: -60 },
+    hidden: { opacity: 0, x: -16 },
     visible: { opacity: 1, x: 0 },
   },
   fadeRight: {
-    hidden: { opacity: 0, x: 60 },
+    hidden: { opacity: 0, x: 16 },
     visible: { opacity: 1, x: 0 },
   },
   scale: {
-    hidden: { opacity: 0, scale: 0.8 },
+    hidden: { opacity: 0, scale: 0.95 },
     visible: { opacity: 1, scale: 1 },
   },
   fade: {

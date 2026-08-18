@@ -167,7 +167,7 @@ export default async function RootLayout({
   };
 
   return (
-    <html lang={locale} className={`${manrope.variable}`} data-scroll-behavior="smooth">
+    <html lang={locale} className={`${manrope.variable} overflow-x-hidden max-w-[100vw] w-full`} data-scroll-behavior="smooth">
       <head>
         <link rel="icon" href="/logo.jpg" type="image/jpeg" />
         <script
@@ -175,7 +175,7 @@ export default async function RootLayout({
           dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
         />
       </head>
-      <body className="antialiased">
+      <body className="antialiased overflow-x-hidden max-w-[100vw] w-full relative">
         <NextIntlClientProvider messages={messages}>
           {children}
         </NextIntlClientProvider>
