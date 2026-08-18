@@ -33,7 +33,7 @@ export default function Hero() {
   }, []);
 
   return (
-    <section id="beranda" className="relative min-h-screen pt-28 pb-16 md:pt-36 md:pb-24 flex items-center overflow-hidden bg-gray-950">
+    <section id="beranda" className="relative pt-20 sm:pt-26 md:pt-28 pb-8 sm:pb-14 overflow-hidden bg-gray-950">
       {/* Background Slideshow */}
       <div className="absolute inset-0 z-0">
         <AnimatePresence mode="wait">
@@ -62,23 +62,23 @@ export default function Hero() {
       </div>
 
       {/* Content */}
-      <div className="relative z-20 max-w-7xl mx-auto px-6 sm:px-8 w-full mt-4">
-        <div className="max-w-3xl space-y-8">
+      <div className="relative z-20 max-w-7xl mx-auto px-4 sm:px-8 w-full">
+        <div className="max-w-3xl space-y-6 sm:space-y-8">
           
           {/* Badges block */}
           <motion.div
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.6, delay: 0.2 }}
-            className="flex flex-wrap gap-2.5"
+            className="flex flex-wrap gap-2 sm:gap-2.5"
           >
-            <span className="inline-flex items-center gap-1.5 px-4 py-2 bg-primary/20 backdrop-blur-sm border border-primary/30 text-white text-xs font-bold rounded-full uppercase tracking-wider">
+            <span className="inline-flex items-center gap-1 px-3 py-1.5 sm:px-4 sm:py-2 bg-primary/25 backdrop-blur-sm border border-primary/35 text-white text-[10px] sm:text-xs font-bold rounded-full uppercase tracking-wider">
               {t("badge1")}
             </span>
-            <span className="inline-flex items-center gap-1.5 px-4 py-2 bg-primary/20 backdrop-blur-sm border border-primary/30 text-white text-xs font-bold rounded-full uppercase tracking-wider">
+            <span className="inline-flex items-center gap-1 px-3 py-1.5 sm:px-4 sm:py-2 bg-primary/25 backdrop-blur-sm border border-primary/35 text-white text-[10px] sm:text-xs font-bold rounded-full uppercase tracking-wider">
               {t("badge2")}
             </span>
-            <span className="inline-flex items-center gap-1.5 px-4 py-2 bg-primary/20 backdrop-blur-sm border border-primary/30 text-white text-xs font-bold rounded-full uppercase tracking-wider">
+            <span className="inline-flex items-center gap-1 px-3 py-1.5 sm:px-4 sm:py-2 bg-primary/25 backdrop-blur-sm border border-primary/35 text-white text-[10px] sm:text-xs font-bold rounded-full uppercase tracking-wider">
               {t("badge3")}
             </span>
           </motion.div>
@@ -88,7 +88,7 @@ export default function Hero() {
             initial={{ opacity: 0, y: 30 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.7, delay: 0.4 }}
-            className="text-white font-display text-3xl sm:text-4xl md:text-5xl lg:text-[56px] font-black leading-tight tracking-tight"
+            className="text-white font-display text-[26px] sm:text-4xl md:text-5xl lg:text-[54px] font-black leading-[1.25] tracking-tight"
           >
             {t("title")}
           </motion.h1>
@@ -98,7 +98,7 @@ export default function Hero() {
             initial={{ opacity: 0, y: 30 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.7, delay: 0.6 }}
-            className="text-white/90 font-sans text-base sm:text-lg md:text-xl leading-relaxed"
+            className="text-white/90 font-sans text-sm sm:text-lg md:text-xl leading-relaxed max-w-2xl"
           >
             {t("subtitle")}
           </motion.p>
@@ -108,46 +108,35 @@ export default function Hero() {
             initial={{ opacity: 0, y: 30 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.7, delay: 0.8 }}
-            className="flex flex-wrap gap-4 pt-2"
+            className="flex flex-col sm:flex-row flex-wrap gap-3 sm:gap-4 pt-1"
           >
-            {/* Button 1 */}
+            {/* Primary WA Button */}
             <a
-              href="https://wa.me/6281234567890?text=Halo%20Istana%20Gypsum"
+              href="https://wa.me/6281234567890?text=Halo%20Istana%20Gypsum%2C%20saya%20ingin%20konsultasi%20mengenai%20proyek%20plafon%2Finterior."
               target="_blank"
               rel="noopener noreferrer"
-              className="bg-primary-container text-on-primary-container px-4 py-2.5 md:px-6 md:py-4 rounded-lg md:rounded-xl font-bold text-xs md:text-sm hover:bg-brand-deep hover:scale-105 transition-all duration-300 shadow-md flex items-center gap-2"
+              className="w-full sm:w-auto bg-green-600 hover:bg-green-700 text-white px-5 py-3.5 sm:px-6 sm:py-4 rounded-xl font-bold text-xs sm:text-sm hover:scale-105 transition-all duration-300 shadow-lg flex items-center justify-center gap-2"
             >
-              <MessageCircle className="w-4 h-4 md:w-5 md:h-5 animate-pulse" />
-              {t("cta1")}
-            </a>
-            
-            {/* Button 2 */}
-            <a
-              href="https://wa.me/6281234567890"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="bg-green-600 hover:bg-green-700 text-white px-4 py-2.5 md:px-6 md:py-4 rounded-lg md:rounded-xl font-bold text-xs md:text-sm hover:scale-105 transition-all duration-300 shadow-md flex items-center gap-2"
-            >
-              <MessageCircle className="w-4 h-4 md:w-5 md:h-5" />
+              <MessageCircle className="w-4 h-4 sm:w-5 sm:h-5 animate-pulse" />
               {t("cta2")}
             </a>
 
-            {/* Button 3 */}
+            {/* Calculator CTA */}
             <a
-              href="#portofolio"
-              className="bg-white/10 backdrop-blur-md border border-white/20 text-white px-4 py-2.5 md:px-6 md:py-4 rounded-lg md:rounded-xl font-bold text-xs md:text-sm hover:bg-white/20 transition-all duration-300 flex items-center gap-2"
+              href="/kalkulator-biaya"
+              className="w-full sm:w-auto bg-gold-accent hover:bg-yellow-500 text-gray-950 px-5 py-3.5 sm:px-6 sm:py-4 rounded-xl font-bold text-xs sm:text-sm hover:scale-105 transition-all duration-300 shadow-md flex items-center justify-center gap-2"
             >
-              {t("cta3")}
-              <ArrowRight className="w-3.5 h-3.5 md:w-4 md:h-4" />
+              <FileText className="w-4 h-4 sm:w-5 sm:h-5" />
+              {t("cta4")}
             </a>
 
-            {/* Button 4 */}
+            {/* Portfolio Link */}
             <a
-              href="#contact"
-              className="bg-gold-accent hover:bg-yellow-600 text-gray-900 px-4 py-2.5 md:px-6 md:py-4 rounded-lg md:rounded-xl font-bold text-xs md:text-sm hover:scale-105 transition-all duration-300 shadow-md flex items-center gap-2"
+              href="/portofolio"
+              className="w-full sm:w-auto bg-white/10 hover:bg-white/20 text-white backdrop-blur-md px-5 py-3.5 sm:px-6 sm:py-4 rounded-xl font-bold text-xs sm:text-sm hover:scale-105 transition-all duration-300 border border-white/20 flex items-center justify-center gap-2"
             >
-              <FileText className="w-4 h-4 md:w-5 md:h-5" />
-              {t("cta4")}
+              {t("cta3")}
+              <ArrowRight className="w-3.5 h-3.5 sm:w-4 sm:h-4" />
             </a>
           </motion.div>
         </div>

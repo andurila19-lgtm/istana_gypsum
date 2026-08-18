@@ -63,6 +63,7 @@ export default function SvgMap() {
               style={{ left: `${city.x}%`, top: `${city.y}%` }}
               onMouseEnter={() => setHoveredCity(city)}
               onMouseLeave={() => setHoveredCity(null)}
+              onClick={() => setHoveredCity(city)}
             >
               {/* Outer pulse */}
               <div className="absolute -inset-2.5 bg-primary/30 rounded-full blur-sm scale-75 group-hover:scale-125 opacity-0 group-hover:opacity-100 transition-all duration-300 animate-ping" />

@@ -23,38 +23,43 @@ export default function Partnership() {
       title: t("p3Title"),
       desc: t("p3Desc"),
     },
+    {
+      icon: Briefcase,
+      title: "Harga Grosir Kontraktor",
+      desc: "Penawaran harga borongan dan suplai material partai besar khusus mitra rekanan.",
+    },
   ];
 
   return (
-    <section id="partnership" className="py-20 md:py-28 bg-gray-50 border-t border-gray-150">
-      <div className="max-w-7xl mx-auto px-6 sm:px-8">
+    <section id="partnership" className="py-12 sm:py-20 md:py-28 bg-gray-50 border-t border-gray-150">
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 md:px-8">
         
         {/* Header Block */}
-        <ScrollAnimation className="text-center max-w-3xl mx-auto mb-16">
-          <span className="text-gold-accent font-semibold text-xs tracking-[0.2em] block mb-4 uppercase">
+        <ScrollAnimation className="text-center max-w-3xl mx-auto mb-8 sm:mb-12 md:mb-16">
+          <span className="text-gold-accent font-semibold text-xs tracking-[0.2em] block mb-2 sm:mb-4 uppercase">
             {t("badge")}
           </span>
-          <h2 className="font-display text-3xl sm:text-4xl lg:text-[48px] font-extrabold text-primary leading-tight mb-6">
+          <h2 className="font-display text-2xl sm:text-3xl lg:text-[42px] font-extrabold text-primary leading-tight mb-3 sm:mb-6">
             {t("title")}
           </h2>
-          <p className="text-on-surface-variant font-sans text-base sm:text-lg leading-relaxed text-gray-600">
+          <p className="text-on-surface-variant font-sans text-xs sm:text-base leading-relaxed text-gray-600">
             {t("subtitle")}
           </p>
         </ScrollAnimation>
 
-        {/* Pillars Grid */}
-        <div className="grid grid-cols-1 md:grid-cols-3 gap-8 mb-12">
+        {/* Pillars Grid (2 cols mobile, 3 cols tablet, 4 cols desktop) */}
+        <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-3 sm:gap-5 lg:gap-6 mb-8 sm:mb-12">
           {pillars.map((pillar, idx) => (
-            <ScrollAnimation key={idx} delay={idx * 0.05} variant="fadeUp">
-              <div className="bg-white p-8 rounded-2xl border border-gray-200 hover:border-primary/20 hover:shadow-lg transition-all duration-300 h-full flex flex-col justify-between">
+            <ScrollAnimation key={idx} delay={idx * 0.04} variant="fadeUp">
+              <div className="bg-white p-3.5 sm:p-6 md:p-7 rounded-xl sm:rounded-2xl border border-gray-200 hover:border-primary/20 hover:shadow-lg transition-all duration-300 h-full flex flex-col justify-between shadow-xs">
                 <div>
-                  <div className="w-12 h-12 bg-primary/10 rounded-xl flex items-center justify-center text-primary mb-6">
-                    <pillar.icon className="w-6 h-6" />
+                  <div className="w-8 h-8 sm:w-11 sm:h-11 bg-primary/10 rounded-lg sm:rounded-xl flex items-center justify-center text-primary mb-3 sm:mb-5">
+                    <pillar.icon className="w-4 h-4 sm:w-5.5 sm:h-5.5" />
                   </div>
-                  <h3 className="font-display font-bold text-xl text-gray-900 mb-3">
+                  <h3 className="font-display font-bold text-xs sm:text-base md:text-lg text-gray-900 mb-1.5 sm:mb-2.5 leading-snug">
                     {pillar.title}
                   </h3>
-                  <p className="text-on-surface-variant text-sm sm:text-base leading-relaxed text-gray-500">
+                  <p className="text-on-surface-variant text-[11px] sm:text-sm leading-relaxed text-gray-500 line-clamp-3 sm:line-clamp-none">
                     {pillar.desc}
                   </p>
                 </div>

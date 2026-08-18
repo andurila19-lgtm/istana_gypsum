@@ -33,47 +33,55 @@ export default function Testimonials() {
       date: t("date3"),
       avatar: "https://lh3.googleusercontent.com/aida-public/AB6AXuDX-ofvcgonlyAwGNv0Mu09uNqRTKwBIMVOSKNbe66mQiLXTaKW66ZtJ0zeLrGbraZEmKF-K7-hxZq5nXsksLwiOxlJ1xkrpht2hp9sjkkoXClwTLqg1AX2qiKUMfx9eYMUqkO9hK84veqH0jAgqTY3sJhptdT1bB-5TpFwBh20FiEFEz3iqfRNxmKalc_rQjEDMUok9hm46THaCvLesCOILMy0ksyPde_r5DiYlObIG64996zjWCvKIRsI9OqXy81k25Tcfrcs5w8",
     },
+    {
+      name: "Drs. Bambang S.",
+      role: "Owner Kafe & Resto, Ponorogo",
+      content: "Plafon drop ceiling dengan hidden LED di kafe saya selesai tepat waktu. Pengunjung sangat memuji suasananya. Sangat profesional!",
+      rating: 5,
+      date: "1 bulan lalu",
+      avatar: "https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?q=80&w=150&auto=format&fit=crop",
+    },
   ];
 
   return (
-    <section id="testimoni" className="py-20 md:py-28 bg-surface-container-low">
-      <div className="max-w-7xl mx-auto px-6 sm:px-8">
+    <section id="testimoni" className="py-12 sm:py-20 md:py-28 bg-surface-container-low">
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 md:px-8">
         
         {/* Header block */}
-        <ScrollAnimation className="flex flex-col md:flex-row justify-between items-start md:items-end mb-16 gap-6">
+        <ScrollAnimation className="flex flex-col md:flex-row justify-between items-start md:items-end mb-8 sm:mb-12 md:mb-16 gap-4 sm:gap-6">
           <div>
-            <span className="text-gold-accent font-semibold text-xs tracking-[0.2em] block mb-4 uppercase">
+            <span className="text-gold-accent font-semibold text-xs tracking-[0.2em] block mb-2 sm:mb-4 uppercase">
               {t("badge")}
             </span>
-            <h2 className="font-display text-3xl sm:text-4xl lg:text-[48px] font-extrabold text-primary leading-tight">
+            <h2 className="font-display text-2xl sm:text-3xl lg:text-[42px] font-extrabold text-primary leading-tight">
               {t("title")}
             </h2>
           </div>
           
           {/* Mock Google Review Overall Rating Badge */}
-          <div className="flex items-center gap-3.5 bg-white border border-gray-150 p-4.5 rounded-2xl shadow-sm">
-            <span className="text-2xl font-black text-gray-900 leading-none">4.9</span>
+          <div className="flex items-center gap-3 bg-white border border-gray-150 p-3.5 sm:p-4.5 rounded-2xl shadow-sm">
+            <span className="text-xl sm:text-2xl font-black text-gray-900 leading-none">4.9</span>
             <div>
               <div className="flex text-amber-500 gap-0.5 mb-1">
                 {Array.from({ length: 5 }).map((_, idx) => (
-                  <Star key={idx} className="w-4 h-4 fill-amber-500 text-amber-500" />
+                  <Star key={idx} className="w-3.5 h-3.5 sm:w-4 sm:h-4 fill-amber-500 text-amber-500" />
                 ))}
               </div>
-              <p className="text-[10px] font-bold text-gray-500 uppercase tracking-widest leading-none">
+              <p className="text-[9px] sm:text-[10px] font-bold text-gray-500 uppercase tracking-widest leading-none">
                 {t("ratingSub")}
               </p>
             </div>
           </div>
         </ScrollAnimation>
 
-        {/* Reviews Grid */}
-        <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
+        {/* Reviews Grid (2 cols mobile, 3 cols tablet, 4 cols desktop) */}
+        <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-3 sm:gap-5 lg:gap-6">
           {testimonials.map((t, i) => (
-            <ScrollAnimation key={t.name} delay={i * 0.08} variant="fadeUp">
-              <div className="bg-surface-container-lowest p-8 rounded-2xl border border-surface-container-high soft-shadow h-full flex flex-col justify-between relative group hover:border-primary/20 transition-all duration-300">
+            <ScrollAnimation key={t.name} delay={i * 0.04} variant="fadeUp">
+              <div className="bg-surface-container-lowest p-3.5 sm:p-6 rounded-xl sm:rounded-2xl border border-surface-container-high soft-shadow h-full flex flex-col justify-between relative group hover:border-primary/20 transition-all duration-300 shadow-xs">
                 
                 {/* Google logo watermark badge */}
-                <div className="absolute top-8 right-8 text-gray-300 font-extrabold text-sm select-none group-hover:text-primary/25 transition-colors">
+                <div className="absolute top-3.5 right-3.5 sm:top-6 sm:right-6 text-gray-300 font-extrabold text-xs sm:text-sm select-none group-hover:text-primary/25 transition-colors">
                   <span className="text-blue-500">G</span>
                   <span className="text-red-500">o</span>
                   <span className="text-yellow-500">o</span>
@@ -84,39 +92,36 @@ export default function Testimonials() {
 
                 <div>
                   {/* Rating Stars */}
-                  <div className="flex text-amber-500 gap-0.5 mb-4">
+                  <div className="flex text-amber-500 gap-0.5 mb-2 sm:mb-3">
                     {Array.from({ length: t.rating }).map((_, idx) => (
-                      <Star key={idx} className="w-4.5 h-4.5 fill-amber-500 text-amber-500" />
+                      <Star key={idx} className="w-3.5 h-3.5 sm:w-4 sm:h-4 fill-amber-500 text-amber-500" />
                     ))}
                   </div>
                   
                   {/* Testimonial Content */}
-                  <p className="text-on-surface-variant font-sans text-sm sm:text-base leading-relaxed mb-8 italic text-gray-600">
+                  <p className="text-on-surface-variant font-sans text-[11px] sm:text-sm leading-relaxed mb-4 sm:mb-6 italic text-gray-600 line-clamp-4 sm:line-clamp-none">
                     &ldquo;{t.content}&rdquo;
                   </p>
                 </div>
 
                 {/* Author Info */}
-                <div className="flex items-center gap-4 pt-6 border-t border-surface-container-high">
-                  <div className="relative w-12 h-12 rounded-full overflow-hidden shrink-0 border border-gray-100">
+                <div className="flex items-center gap-2.5 sm:gap-3.5 pt-3 sm:pt-4 border-t border-surface-container-high">
+                  <div className="relative w-8 h-8 sm:w-11 sm:h-11 rounded-full overflow-hidden shrink-0 border border-gray-100">
                     <Image
                       src={t.avatar}
                       alt={t.name}
                       fill
                       className="object-cover"
-                      sizes="48px"
+                      sizes="44px"
                     />
                   </div>
-                  <div className="w-full">
+                  <div className="w-full overflow-hidden">
                     <div className="flex justify-between items-center w-full">
-                      <p className="font-display font-bold text-primary text-sm sm:text-base">
+                      <p className="font-display font-bold text-primary text-xs sm:text-sm truncate">
                         {t.name}
                       </p>
-                      <span className="text-[10px] text-gray-400 font-medium shrink-0">
-                        {t.date}
-                      </span>
                     </div>
-                    <p className="text-on-surface-variant text-xs text-gray-400 mt-0.5 leading-none">
+                    <p className="text-on-surface-variant text-[10px] sm:text-xs text-gray-400 mt-0.5 truncate">
                       {t.role}
                     </p>
                   </div>

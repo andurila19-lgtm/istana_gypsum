@@ -33,25 +33,25 @@ export default function FAQ() {
   };
 
   return (
-    <section id="faq" className="py-20 md:py-28 bg-white">
-      <div className="max-w-7xl mx-auto px-6 sm:px-8">
-        <div className="grid grid-cols-1 lg:grid-cols-2 gap-16">
+    <section id="faq" className="py-12 sm:py-20 md:py-28 bg-white">
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 md:px-8">
+        <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 lg:gap-16">
           {/* Left Panel */}
-          <ScrollAnimation variant="fadeLeft" className="space-y-6">
-            <span className="text-gold-accent font-semibold text-xs tracking-[0.2em] block mb-4 uppercase">
+          <ScrollAnimation variant="fadeLeft" className="space-y-4 sm:space-y-6">
+            <span className="text-gold-accent font-semibold text-xs tracking-[0.2em] block mb-2 sm:mb-4 uppercase">
               {t("badge")}
             </span>
-            <h2 className="font-display text-3xl sm:text-4xl lg:text-[48px] font-extrabold text-primary leading-tight">
+            <h2 className="font-display text-2xl sm:text-3xl lg:text-[42px] font-extrabold text-primary leading-tight">
               {t("title")}
             </h2>
-            <p className="text-on-surface-variant font-sans text-base sm:text-lg leading-relaxed max-w-md">
+            <p className="text-on-surface-variant font-sans text-xs sm:text-base leading-relaxed max-w-md">
               {t("desc")}
             </p>
             <a
               href="https://wa.me/6281234567890"
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex bg-primary-container text-on-primary-container px-6 py-3 rounded-xl font-bold items-center gap-2 hover:scale-105 transition-all shadow-sm text-sm"
+              className="inline-flex bg-primary-container text-on-primary-container px-5 py-3 sm:px-6 sm:py-3 rounded-xl font-bold items-center gap-2 hover:scale-105 transition-all shadow-sm text-xs sm:text-sm"
             >
               {t("cta")} <ArrowRight className="w-4 h-4" />
             </a>

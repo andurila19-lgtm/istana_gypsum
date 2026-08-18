@@ -2,8 +2,8 @@ import { defineRouting } from "next-intl/routing";
 import { createNavigation } from "next-intl/navigation";
 
 export const routing = defineRouting({
-  // A list of all locales that are supported
-  locales: ["id", "en"],
+  // A list of all locales that are supported (Indonesia target only)
+  locales: ["id"],
   
   // Used when no locale matches
   defaultLocale: "id",

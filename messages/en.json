@@ -8,6 +8,7 @@
     "beranda": "Home",
     "tentang": "About",
     "layanan": "Services",
+    "kalkulator": "Calculator",
     "portofolio": "Portfolio",
     "faq": "FAQ",
     "kontak": "Contact",
@@ -33,9 +34,16 @@
     "craftsmen": "Expert Craftsmen"
   },
   "Trust": {
-    "badge": "Trust & Reliability",
-    "title": "Why Clients Trust Istana Gypsum?",
-    "subtitle": "Our commitment is to deliver the highest craftsmanship quality along with ultimate transparency in every contract agreement.",
+    "badge": "Why Choose Us",
+    "title": "Why Choose Istana Gypsum?",
+    "subtitle": "We maintain service quality through official product certifications and standardized quality control commitments.",
+    "certTitle": "Official Certifications",
+    "cert1Title": "Jayaboard Quality Certification",
+    "cert1Desc": "Licensed applicator with high-precision installation standards.",
+    "cert2Title": "Physical Maintenance Warranty",
+    "cert2Desc": "Ceiling crack protection quality guarantee for 180 working days.",
+    "reviewsTitle": "Google Reviews",
+    "partnerTitle": "Partners & Material Suppliers",
     "items": {
       "material": {
         "title": "High Quality Materials",
@@ -357,7 +365,6 @@
   },
   "Floating": {
     "whatsapp": "WhatsApp Consultation",
-    "call": "Call Direct",
     "top": "Back to Top"
   },
   "CTA": {
@@ -365,54 +372,72 @@
     "subtitle": "Consult your ceiling and interior needs with our professional team. Free site survey and cost estimation!",
     "button": "Contact via WhatsApp"
   },
-  "Trust": {
-    "badge": "Why Choose Us",
-    "title": "Why Choose Istana Gypsum?",
-    "subtitle": "We maintain service quality through official product certifications and standardized quality control commitments.",
-    "certTitle": "Official Certifications",
-    "cert1Title": "Jayaboard Quality Certification",
-    "cert1Desc": "Licensed applicator with high-precision installation standards.",
-    "cert2Title": "Physical Maintenance Warranty",
-    "cert2Desc": "Ceiling crack protection quality guarantee for 180 working days.",
-    "reviewsTitle": "Google Reviews",
-    "partnerTitle": "Partners & Material Suppliers",
-    "items": {
-      "material": {
-        "title": "Quality Materials",
-        "desc": "We only use high-quality gypsum, PVC, and lightweight steel frames from certified official suppliers."
-      },
-      "team": {
-        "title": "Professional Team",
-        "desc": "Executed by experienced craftsmen trained in precision ceiling installation, partitioning, and interior finishing."
-      },
-      "price": {
-        "title": "Transparent Pricing",
-        "desc": "Cost estimates are provided in writing through an official budget plan before work begins, with no hidden fees."
-      },
-      "time": {
-        "title": "On-Time Delivery",
-        "desc": "Commitment to project completion on the agreed schedule, with regular progress monitoring and updates."
-      },
-      "warranty": {
-        "title": "Guaranteed Work",
-        "desc": "Every project comes with a written physical maintenance warranty to ensure long-term workmanship quality."
-      },
-      "consult": {
-        "title": "Free Consultation",
-        "desc": "Free site survey and interior design consultation services for all areas within our coverage at no cost."
-      }
-    }
-  },
   "Partnership": {
     "badge": "B2B Partnership",
     "title": "Contractor & Developer Partnership",
-    "subtitle": "We offer premium material supply and professional installation services at project-specific wholesale rates.",
-    "p1Title": "Project-Specific Pricing",
-    "p1Desc": "Get special wholesale pricing on materials and installation tariffs tailored for commercial and residential developments.",
+    "subtitle": "We provide premium material supply and professional installation services with specialized project rates.",
+    "p1Title": "Special Project Pricing",
+    "p1Desc": "Get wholesale material discounts and dedicated installation rates for commercial and residential developments.",
     "p2Title": "Dedicated Project Manager",
-    "p2Desc": "A single point of contact to ensure seamless site coordination, strict quality control, and schedule adherence.",
-    "p3Title": "Priority Dispatch & Scheduling",
-    "p3Desc": "Fast-tracked site surveys and priority material delivery to keep your construction timeline running smoothly.",
+    "p2Desc": "A single point of contact to ensure seamless on-site coordination, strict quality control, and on-time completion.",
+    "p3Title": "Priority Schedule & Delivery",
+    "p3Desc": "Fast-track site surveys and prioritized material logistics to keep your construction timeline on track.",
     "cta": "Submit Partnership Proposal"
+  },
+  "Calculator": {
+    "badge": "Cost & Material Estimator",
+    "title": "Estimate Your Ceiling & Interior Project Costs",
+    "subtitle": "Simulate material needs and installation costs with transparent pricing. Send the breakdown straight to WhatsApp for a free site survey.",
+    "step1": "1. Select Work Type",
+    "step2": "2. Enter Room Dimensions",
+    "step3": "3. Select Framing & Design",
+    "serviceType": "Material / Service Option",
+    "types": {
+      "gypsum_standard": "Standard Gypsum Ceiling (Aplus/Star 9mm)",
+      "gypsum_premium": "Premium Gypsum Ceiling (Jayaboard / Elephant 9mm)",
+      "pvc_standard": "Minimalist Glossy White PVC Ceiling",
+      "pvc_premium": "Wood Grain / Textured Luxury PVC Ceiling",
+      "partition_2side": "Double-Sided Gypsum Partition (Sound Insulated)",
+      "grc_board": "Water-Resistant GRC Board (Semi-Outdoor/Moist Area)"
+    },
+    "dimensions": "Room Dimensions",
+    "length": "Room Length (meters)",
+    "width": "Room Width (meters)",
+    "areaCustom": "Or Enter Total Area (m²)",
+    "frameType": "Framing System",
+    "frames": {
+      "galvalum_standar": "Hollow Galvalum 0.3mm (Standard)",
+      "galvalum_premium": "Hollow Galvalum 0.35mm (Heavy Duty Rust-Proof)",
+      "metal_furing": "Metal Furing System (Premium Ceiling)"
+    },
+    "modelType": "Ceiling Design Model",
+    "models": {
+      "flat": "Flat Minimalist (Standard Level)",
+      "drop_1level": "1-Level Drop Ceiling (+ Rp25.000/m)",
+      "drop_led": "Drop Ceiling + Hidden LED Cove (+ Rp45.000/m)"
+    },
+    "estimateResult": "Cost Estimate Summary",
+    "totalArea": "Total Area",
+    "pricePerMeter": "Estimated Rate per m²",
+    "totalEstimate": "Total Estimated Range",
+    "workDuration": "Estimated Completion Time",
+    "days": "Working Days",
+    "notes": "*Estimates include main materials, compounding/screws accessories, framing, and expert labor. Final quote will be confirmed during the free site survey.",
+    "sendWA": "Send Estimate Breakdown to WhatsApp",
+    "freeSurveyBadge": "Free On-Site Survey & Official Quote"
+  },
+  "AIAssistant": {
+    "triggerTitle": "Ask AI CS Assistant",
+    "headerTitle": "Istana Gypsum Virtual Assistant",
+    "status": "Online 24/7 • Fast Response",
+    "welcome": "Hello! Welcome to Istana Gypsum. How can we help you today with ceiling specs, gypsum vs PVC comparisons, cost estimates, or booking a free survey?",
+    "inputPlaceholder": "Type your question here...",
+    "quickQuestions": "Popular Questions:",
+    "q1": "Which is better: Gypsum or PVC?",
+    "q2": "What is the average cost per m²?",
+    "q3": "How do I book a free site survey?",
+    "q4": "Do you provide a workmanship warranty?",
+    "consultWA": "Continue Chat on WhatsApp",
+    "disclaimer": "AI assistant trained with Istana Gypsum technical standards and service catalog."
   }
 }

@@ -12,7 +12,10 @@ export default getRequestConfig(async ({ requestLocale }) => {
 
   return {
     locale,
-    // Load messages from messages directory in root
-    messages: (await import(`../../messages/${locale}.json`)).default
+    messages: (
+      await (locale === "en"
+        ? import("../../messages/en.json")
+        : import("../../messages/id.json"))
+    ).default,
   };
 });

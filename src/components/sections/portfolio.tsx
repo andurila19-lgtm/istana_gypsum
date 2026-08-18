@@ -128,8 +128,11 @@ const projects: ProjectItem[] = [
   },
 ];
 
-export default function Portfolio() {
+import { useCmsData } from "@/lib/cms-store";
+
+export default function Portfolio({ limit }: { limit?: number }) {
   const t = useTranslations("Portfolio");
+  const { data: cmsData } = useCmsData();
   const [activeCategory, setActiveCategory] = useState("Semua");
   const [selectedImage, setSelectedImage] = useState<{ src: string; alt: string } | null>(null);
 
@@ -139,41 +142,42 @@ export default function Portfolio() {
     { label: t("categories.office"), value: "Kantor" },
     { label: t("categories.cafe"), value: "Cafe" },
     { label: t("categories.mosque"), value: "Masjid" },
-    { label: t("categories.school"), value: "Sekolah" },
     { label: t("categories.hotel"), value: "Hotel" },
   ];
 
-  const filteredProjects =
+  const currentProjects = cmsData.projects && cmsData.projects.length > 0 ? cmsData.projects : projects;
+
+  const filteredProjects = (
     activeCategory === "Semua"
-      ? projects
-      : projects.filter((project) => project.type === activeCategory);
+      ? currentProjects
+      : currentProjects.filter((project) => project.type === activeCategory)
+  ).slice(0, limit || currentProjects.length);
 
   return (
-    <section id="portofolio" className="py-20 md:py-28 bg-white">
-      <div className="max-w-7xl mx-auto px-6 sm:px-8">
-        
+    <section id="portofolio" className="py-12 sm:py-20 md:py-28 bg-white">
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 md:px-8">
+
         {/* Header Block */}
-        <div className="flex flex-col md:flex-row justify-between items-end mb-16 gap-8">
+        <div className="flex flex-col md:flex-row justify-between items-start md:items-end mb-8 sm:mb-12 md:mb-16 gap-4 sm:gap-8">
           <div className="max-w-2xl">
-            <span className="text-gold-accent font-semibold text-xs tracking-[0.2em] block mb-4 uppercase">
+            <span className="text-gold-accent font-semibold text-xs tracking-[0.2em] block mb-2 sm:mb-4 uppercase">
               {t("badge")}
             </span>
-            <h2 className="font-display text-3xl sm:text-4xl lg:text-[48px] font-extrabold text-primary leading-tight">
+            <h2 className="font-display text-2xl sm:text-3xl lg:text-[42px] font-extrabold text-primary leading-tight">
               {t("title")}
             </h2>
           </div>
-          
+
           {/* Categories Tab Navigation */}
-          <div className="flex flex-wrap gap-2.5 overflow-x-auto pb-2 scrollbar-hide w-full md:w-auto">
+          <div className="flex flex-wrap gap-2 sm:gap-2.5 overflow-x-auto pb-1 scrollbar-hide w-full md:w-auto">
             {categories.map((category) => (
               <button
                 key={category.value}
                 onClick={() => setActiveCategory(category.value)}
-                className={`px-5 py-2.5 rounded-full font-bold text-xs sm:text-sm tracking-wide transition-all duration-300 ${
-                  activeCategory === category.value
+                className={`px-3.5 py-2 sm:px-5 sm:py-2.5 rounded-full font-bold text-xs sm:text-sm tracking-wide transition-all duration-300 ${activeCategory === category.value
                     ? "bg-primary text-white shadow-md shadow-primary/25 scale-105"
                     : "bg-surface-container-high text-on-surface-variant hover:bg-primary/10 hover:text-primary"
-                }`}
+                  }`}
               >
                 {category.label}
               </button>
@@ -181,40 +185,41 @@ export default function Portfolio() {
           </div>
         </div>
 
-        {/* Pinterest style Masonry Gallery columns */}
-        <div className="columns-1 sm:columns-2 lg:columns-3 gap-6 space-y-6">
+        {/* Responsive Grid Gallery (2 cols mobile, 3 cols tablet, 4 cols desktop) */}
+        <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-3 sm:gap-5 lg:gap-6">
           {filteredProjects.map((project, i) => {
-            const projTitle = t(`projects.${project.titleKey}`);
-            const projCat = t(`projects.${project.categoryKey}`);
-            const projDesc = t(`projects.${project.descKey}`);
+            const projTitle = (project as any).title || t(`projects.${(project as any).titleKey}`);
+            const projCat = (project as any).category || t(`projects.${(project as any).categoryKey}`);
+            const projDesc = (project as any).desc || t(`projects.${(project as any).descKey}`);
+            const keyId = (project as any).id || (project as any).titleKey || i;
             return (
-              <ScrollAnimation key={project.titleKey} delay={i * 0.03} variant="scale" className="break-inside-avoid">
+              <ScrollAnimation key={keyId} delay={i * 0.02} variant="scale">
                 <div
                   onClick={() => setSelectedImage({ src: project.image, alt: projTitle })}
-                  className="relative group overflow-hidden rounded-2xl cursor-pointer bg-surface shadow-sm hover:shadow-lg transition-shadow duration-300 border border-surface-container-high"
+                  className="relative group overflow-hidden rounded-xl sm:rounded-2xl cursor-pointer bg-surface shadow-xs hover:shadow-lg transition-all duration-300 border border-surface-container-high h-full flex flex-col"
                 >
                   {/* Image */}
-                  <div className="relative w-full h-[320px] sm:h-[400px]">
+                  <div className="relative w-full h-[180px] sm:h-[260px] md:h-[300px]">
                     <Image
                       src={project.image}
                       alt={projTitle}
                       fill
-                      sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"
+                      sizes="(max-width: 640px) 50vw, (max-width: 1024px) 33vw, 25vw"
                       className="object-cover transition-transform duration-700 group-hover:scale-105"
                     />
-                    
-                    {/* Hover Info Overlay */}
-                    <div className="absolute inset-0 bg-gradient-to-t from-brand-deep/95 via-brand-deep/40 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-550 flex flex-col justify-end p-6">
-                      <span className="text-gold-accent font-bold text-[10px] uppercase tracking-widest bg-brand-deep px-2.5 py-1 rounded-md w-fit mb-2">
-                        {project.type} • {projCat}
+
+                    {/* Info Overlay */}
+                    <div className="absolute inset-0 bg-gradient-to-t from-brand-deep/95 via-brand-deep/50 to-transparent p-2.5 sm:p-5 flex flex-col justify-end">
+                      <span className="text-gold-accent font-bold text-[8px] sm:text-[10px] uppercase tracking-widest bg-brand-deep/90 px-1.5 py-0.5 rounded-md w-fit mb-1 border border-gold-accent/30">
+                        {project.type}
                       </span>
-                      <h3 className="text-white font-display text-lg font-black leading-snug">
+                      <h3 className="text-white font-display text-xs sm:text-base font-bold leading-snug truncate">
                         {projTitle}
                       </h3>
-                      <p className="text-white/80 text-xs sm:text-sm mt-1 leading-normal font-sans">
+                      <p className="text-white/80 text-[10px] sm:text-xs mt-0.5 leading-snug font-sans line-clamp-2 hidden sm:block">
                         {projDesc}
                       </p>
-                      <span className="text-gold-accent text-xs font-bold mt-4 flex items-center gap-1">
+                      <span className="text-gold-accent text-[9px] sm:text-xs font-bold mt-1 sm:mt-2 flex items-center gap-0.5">
                         {t("viewDetail")} →
                       </span>
                     </div>

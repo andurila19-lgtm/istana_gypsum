@@ -2,7 +2,7 @@
 
 import ScrollAnimation from "@/components/ui/scroll-animation";
 import SectionHeader from "@/components/ui/section-header";
-import { Star, ShieldCheck, Sparkles, Trophy } from "lucide-react";
+import { Star, ShieldCheck, Trophy } from "lucide-react";
 import { useTranslations } from "next-intl";
 
 const googleReviews = [
@@ -46,8 +46,8 @@ export default function TrustIndicators() {
   ];
 
   return (
-    <section className="py-20 md:py-28 bg-gray-50">
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <section className="py-12 sm:py-20 md:py-28 bg-gray-50">
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 md:px-8">
         <ScrollAnimation>
           <SectionHeader
             title={t("title")}
@@ -55,11 +55,11 @@ export default function TrustIndicators() {
           />
         </ScrollAnimation>
 
-        <div className="grid lg:grid-cols-3 gap-10 items-start">
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 lg:gap-10 items-start">
           {/* Certificates */}
           <ScrollAnimation variant="fadeLeft" className="lg:col-span-1 space-y-6">
             <h4 className="text-gray-900 font-bold text-lg mb-4 font-[var(--font-display)] flex items-center gap-2">
-              <Sparkles className="w-5 h-5 text-primary" />
+              <Trophy className="w-5 h-5 text-primary" />
               {t("certTitle")}
             </h4>
             <div className="space-y-4">
@@ -102,15 +102,15 @@ export default function TrustIndicators() {
           </ScrollAnimation>
 
           {/* Partner & Client logos grid */}
-          <ScrollAnimation variant="fadeRight" className="lg:col-span-1 space-y-6">
-            <h4 className="text-gray-900 font-bold text-lg mb-4 font-[var(--font-display)]">{t("partnerTitle")}</h4>
-            <div className="grid grid-cols-2 gap-4">
+          <ScrollAnimation variant="fadeRight" className="lg:col-span-1 space-y-4 sm:space-y-6">
+            <h4 className="text-gray-900 font-bold text-base sm:text-lg mb-3 sm:mb-4 font-[var(--font-display)]">{t("partnerTitle")}</h4>
+            <div className="grid grid-cols-2 gap-2.5 sm:gap-3">
               {partners.map((partner) => (
                 <div
                   key={partner}
-                  className="bg-white border border-gray-150 py-4.5 rounded-2xl flex items-center justify-center shadow-xs hover:border-primary/30 transition-colors"
+                  className="bg-white border border-gray-150 py-3 sm:py-4 px-2 rounded-xl sm:rounded-2xl flex items-center justify-center shadow-xs hover:border-primary/30 transition-colors"
                 >
-                  <span className="text-gray-400 hover:text-gray-700 text-xs font-bold transition-colors select-none">
+                  <span className="text-gray-600 hover:text-gray-900 text-[11px] sm:text-xs font-bold text-center transition-colors select-none">
                     {partner}
                   </span>
                 </div>

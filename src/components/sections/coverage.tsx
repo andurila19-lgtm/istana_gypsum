@@ -19,8 +19,8 @@ export default function Coverage() {
   const t = useTranslations("Coverage");
 
   return (
-    <section className="py-20 md:py-28 bg-white overflow-hidden">
-      <div className="max-w-7xl mx-auto px-6 sm:px-8">
+    <section className="py-12 sm:py-20 md:py-28 bg-white overflow-hidden">
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 md:px-8">
         <ScrollAnimation>
           <SectionHeader
             title={t("title")}
@@ -28,17 +28,17 @@ export default function Coverage() {
           />
         </ScrollAnimation>
 
-        <div className="grid lg:grid-cols-2 gap-12 lg:gap-16 items-center">
+        <div className="grid lg:grid-cols-2 gap-8 lg:gap-16 items-center">
           {/* Text panel */}
           <ScrollAnimation variant="fadeLeft">
             <div>
-              <span className="inline-block px-4.5 py-1.5 bg-primary-50 text-primary text-xs font-bold rounded-md mb-4 uppercase tracking-wider">
+              <span className="inline-block px-3.5 py-1 sm:px-4.5 sm:py-1.5 bg-primary-50 text-primary text-[11px] sm:text-xs font-bold rounded-md mb-3 sm:mb-4 uppercase tracking-wider">
                 {t("badge")}
               </span>
-              <h3 className="text-2xl sm:text-3xl md:text-4xl font-bold text-gray-900 leading-tight mb-6 font-[var(--font-display)]">
+              <h3 className="text-xl sm:text-2xl md:text-3xl lg:text-4xl font-bold text-gray-900 leading-tight mb-4 sm:mb-6 font-[var(--font-display)]">
                 {t("title2")}
               </h3>
-              <p className="text-gray-500 text-sm sm:text-base leading-relaxed mb-8">
+              <p className="text-gray-500 text-xs sm:text-base leading-relaxed mb-6 sm:mb-8">
                 {t("desc")}
               </p>
 

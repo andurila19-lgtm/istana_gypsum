@@ -10,8 +10,8 @@ export default function BeforeAfterSection() {
   const t = useTranslations("BeforeAfter");
 
   return (
-    <section className="py-20 md:py-28 bg-surface-container-low overflow-hidden">
-      <div className="max-w-7xl mx-auto px-6 sm:px-8">
+    <section className="py-12 sm:py-20 md:py-28 bg-surface-container-low overflow-hidden">
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 md:px-8">
         
         {/* Section Header */}
         <ScrollAnimation>
@@ -21,16 +21,16 @@ export default function BeforeAfterSection() {
           />
         </ScrollAnimation>
 
-        <div className="grid lg:grid-cols-2 gap-12 lg:gap-16 items-center">
+        <div className="grid lg:grid-cols-2 gap-8 lg:gap-16 items-center">
           
           {/* Key checklist items */}
           <ScrollAnimation variant="fadeLeft">
-            <div className="space-y-6">
-              <span className="inline-block px-4.5 py-1.5 bg-primary/10 text-primary text-xs font-bold rounded-md uppercase tracking-wider">
+            <div className="space-y-4 sm:space-y-6">
+              <span className="inline-block px-3.5 py-1 sm:px-4.5 sm:py-1.5 bg-primary/10 text-primary text-[11px] sm:text-xs font-bold rounded-md uppercase tracking-wider">
                 {t("badge")}
               </span>
-              <h3 className="text-2xl sm:text-3xl md:text-4xl font-bold text-gray-900 leading-tight font-[var(--font-display)]">
-                Flawless Finish in Every Corner
+              <h3 className="text-xl sm:text-2xl md:text-3xl lg:text-4xl font-bold text-gray-900 leading-tight font-[var(--font-display)]">
+                Hasil Pemasangan Rapi &amp; Presisi di Setiap Sudut
               </h3>
               
               <ul className="space-y-4 pt-2">

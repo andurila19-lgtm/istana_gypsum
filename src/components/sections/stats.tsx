@@ -31,17 +31,17 @@ export default function Stats() {
   ];
 
   return (
-    <section className="relative z-30 -mt-16 max-w-7xl mx-auto px-6 sm:px-8">
+    <section className="relative z-30 -mt-6 sm:-mt-16 max-w-7xl mx-auto px-4 sm:px-8">
       <ScrollAnimation variant="fadeUp">
-        <div className="glass p-8 rounded-2xl soft-shadow grid grid-cols-2 md:grid-cols-4 gap-8 text-center">
+        <div className="glass p-5 sm:p-8 rounded-2xl soft-shadow grid grid-cols-2 md:grid-cols-4 gap-4 sm:gap-8 text-center">
           {stats.map((stat, i) => (
-            <div key={stat.label} className="space-y-2">
+            <div key={stat.label} className="space-y-1 sm:space-y-2">
               <p
-                className="text-primary font-display text-4xl sm:text-5xl font-extrabold mb-0"
+                className="text-primary font-display text-3xl sm:text-5xl font-extrabold mb-0 leading-tight"
               >
                 <AnimatedCounter end={stat.value} suffix={stat.suffix} duration={2} />
               </p>
-              <p className="text-secondary font-display text-xs font-bold uppercase tracking-widest leading-normal">
+              <p className="text-secondary font-display text-[10px] sm:text-xs font-bold uppercase tracking-wider leading-normal">
                 {stat.label}
               </p>
             </div>
