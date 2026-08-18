@@ -188,9 +188,9 @@ export default function Portfolio({ limit }: { limit?: number }) {
         {/* Responsive Grid Gallery (2 cols mobile, 3 cols tablet, 4 cols desktop) */}
         <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-3 sm:gap-5 lg:gap-6">
           {filteredProjects.map((project, i) => {
-            const projTitle = (project as any).title || t(`projects.${(project as any).titleKey}`);
-            const projCat = (project as any).category || t(`projects.${(project as any).categoryKey}`);
-            const projDesc = (project as any).desc || t(`projects.${(project as any).descKey}`);
+            const projTitle = (project as any).title || ((project as any).titleKey ? t(`projects.${(project as any).titleKey}`) : "Proyek Plafon Gypsum");
+            const projCat = (project as any).category || ((project as any).categoryKey ? t(`projects.${(project as any).categoryKey}`) : "Interior Plafon");
+            const projDesc = (project as any).desc || ((project as any).descKey ? t(`projects.${(project as any).descKey}`) : "");
             const keyId = (project as any).id || (project as any).titleKey || i;
             return (
               <ScrollAnimation key={keyId} delay={i * 0.02} variant="scale">
